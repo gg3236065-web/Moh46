@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title></title></title>افظل صناع اللعب في التاريخ
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #ffd700;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      width: 250px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #ffd700;
+      color: #000;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffa500;
+    }
+
+    #coins {
+      margin: 15px 0;
+      font-size: 18px;
+      color: #00ffcc;
+    }
+
+    .player-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .player {
+      background: #444;
+      border-radius: 10px;
+      padding: 20px;
+      font-weight: bold;
+      font-size: 16px;
+      box-shadow: 0 0 10px #000;
+      transition: background 0.3s;
+      position: relative;
+    }
+
+    .hidden {
+      background: #222;
+      color: transparent;
+    }
+
+    .hidden::after {
+      content: "؟";
+      color: #fff;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 24px;
+    }
+
+    #hintBox {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ffeb3b;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🏃‍♂️  افظل صناع اللعب في التاريخ
+
+  <input type="text" id="searchInput" placeholder="ابحث عن اسم اللاعب..." />
+  <br>
+  <button onclick="searchPlayer()">🔍 بحث</button>
+  <button onclick="showHint()">💡 تلميح (5 عملات)</button>
+
+  <div id="coins">💰 عملاتك: <span id="coinCount">20</span></div>
+
+  <div class="player-list" id="playerList"></div>
+
+  <div id="hintBox"></div>
+
+  <!-- ✅ ربط ملف JavaScript الخارجي -->
+  <script src="challenge.js"></script>
+</body>
+</html>
